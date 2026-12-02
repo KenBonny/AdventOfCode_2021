@@ -5,6 +5,9 @@
 	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=9e93669a_002D5d5d_002D49c4_002D9379_002Da8d5413674ad/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="Day1" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
   &lt;TestAncestor&gt;&#xD;
     &lt;TestId&gt;xUnit::47BC1616-5046-4446-9B36-53F1641C0A9C::net10.0::Day1&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::47BC1616-5046-4446-9B36-53F1641C0A9C::net10.0::AdventOfCode_2026.Day2.Calculate distances between colors&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::47BC1616-5046-4446-9B36-53F1641C0A9C::net10.0::Day2.Calculate distances between colors&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::47BC1616-5046-4446-9B36-53F1641C0A9C::net10.0::Day2.Calculate distance for a sequence of colors&lt;/TestId&gt;&#xD;
   &lt;/TestAncestor&gt;&#xD;
 &lt;/SessionState&gt;</s:String>
 	

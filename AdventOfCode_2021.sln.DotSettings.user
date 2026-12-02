@@ -8,6 +8,7 @@
     &lt;TestId&gt;xUnit::47BC1616-5046-4446-9B36-53F1641C0A9C::net10.0::AdventOfCode_2026.Day2.Calculate distances between colors&lt;/TestId&gt;&#xD;
     &lt;TestId&gt;xUnit::47BC1616-5046-4446-9B36-53F1641C0A9C::net10.0::Day2.Calculate distances between colors&lt;/TestId&gt;&#xD;
     &lt;TestId&gt;xUnit::47BC1616-5046-4446-9B36-53F1641C0A9C::net10.0::Day2.Calculate distance for a sequence of colors&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::47BC1616-5046-4446-9B36-53F1641C0A9C::net10.0::Day2.Rearrange colors to maximize distance&lt;/TestId&gt;&#xD;
   &lt;/TestAncestor&gt;&#xD;
 &lt;/SessionState&gt;</s:String>
 	
